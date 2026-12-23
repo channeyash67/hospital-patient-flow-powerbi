@@ -25,8 +25,3 @@ An interactive Microsoft Power BI dashboard analyzing patient wait times, depart
 ## Repository Contents
 - `Screenshots/hospital.png` – Dashboard preview screenshot
 - Power BI project/report file (`.pbix` or `.pbip`)
-```[cite: 2, 4]
-
-Also double-check two tiny visual polish items on `hospital.jpg` if you ever re-export it: `Normal 25 (46...)` is slightly truncated on the donut label, and `Neurolo... 91 (9.1%)` clips slightly at the top-left.
-
-When you're ready for Step 2, create the empty GitHub repository and share whether you want to verify your local Git setup first.
